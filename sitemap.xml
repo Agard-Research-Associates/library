@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://library.agardresearchassociates.org/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -132,7 +132,7 @@
   </url>
   <url>
     <loc>https://library.agardresearchassociates.org/veterans-preference-rif/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -177,37 +177,27 @@
   </url>
   <url>
     <loc>https://library.agardresearchassociates.org/public-service-transition/translation-dictionary/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://library.agardresearchassociates.org/veterans-preference-rif/references/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://library.agardresearchassociates.org/veterans-preference-rif/references/veterans-preference-rif-references-v1.0.pdf</loc>
-    <lastmod>2026-11-07</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://library.agardresearchassociates.org/veterans-preference-rif/report/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://library.agardresearchassociates.org/veterans-preference-rif/report/veterans-preference-rif-policy-analysis-v1.0.pdf</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://library.agardresearchassociates.org/veterans-preference-rif/report/veterans-preference-rif-policy-analysis-v1.1.pdf</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://library.agardresearchassociates.org/veterans-preference-rif/summary/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://library.agardresearchassociates.org/veterans-preference-rif/summary/veterans-preference-rif-summary-en.pdf</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
