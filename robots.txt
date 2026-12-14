@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /voter-id/archive/
 
 Sitemap: https://library.agardresearchassociates.org/sitemap.xml
