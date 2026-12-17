@@ -205,4 +205,24 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/tdi-fli/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/tdi-fli/report.pdf</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/tdi-fli/summary-en.pdf</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/tdi-fli/summary-es.pdf</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
