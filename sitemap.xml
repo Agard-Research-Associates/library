@@ -26,6 +26,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://library.agardresearchassociates.org/nj-pay-transparency/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/nj-pay-transparency/nj-pay-transparency-policy-analysis-v1.2.pdf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/nj-pay-transparency/nj-pay-transparency-summary-en-v1.2.pdf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/nj-pay-transparency/nj-pay-transparency-summary-es-v1.2.pdf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://library.agardresearchassociates.org/nj-phone-free-schools/</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -127,11 +147,6 @@
   </url>
   <url>
     <loc>https://library.agardresearchassociates.org/tcava/brief.pdf</loc>
-    <lastmod>2026-11-15</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://library.agardresearchassociates.org/tcava/presentation.pdf</loc>
     <lastmod>2026-11-15</lastmod>
     <priority>0.7</priority>
   </url>
