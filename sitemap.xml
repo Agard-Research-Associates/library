@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://library.agardresearchassociates.org/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -78,6 +78,16 @@
   <url>
     <loc>https://library.agardresearchassociates.org/nonprofit-transparency/nonprofit-transparency-workshop-presentation.pdf</loc>
     <lastmod>2026-11-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/oversight-and-output/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://library.agardresearchassociates.org/oversight-and-output/working-paper.pdf</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
